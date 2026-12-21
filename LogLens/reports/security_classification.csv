@@ -1,0 +1,8 @@
+IP Address,Severity,Reason
+192.168.1.10,INFO,Normal activity
+192.168.1.11,INFO,Normal activity
+192.168.1.12,INFO,Normal activity
+192.168.1.13,INFO,Normal activity
+192.168.1.14,INFO,Normal activity
+192.168.1.99,WARNING,High request volume
+192.168.1.88,MEDIUM,Possible brute-force activity

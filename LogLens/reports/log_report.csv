@@ -1,0 +1,13 @@
+Metric,Value
+Total Requests,20
+Successful Requests,9
+Redirect Requests,0
+Client Errors,10
+Server Errors,1
+Total Failed Requests,11
+Error Percentage,55.00%
+Invalid Log Entries,3
+Invalid Timestamps,2
+Total Suspicious IPs,1
+Total Failed Login IPs,1
+Total Possible Brute Force IPs,1
