@@ -1,0 +1,23 @@
+=============================================
+       SERVER HEALTH SUMMARY REPORT
+=============================================
+Generated At: 2026-12-22 18:42:46.012835
+Total Monitoring Records: 1
+
+----- AVERAGE RESOURCE USAGE -----
+Average CPU Usage: 19.30%
+Average RAM Usage: 77.10%
+Average Disk Usage: 95.00%
+
+----- MAXIMUM RESOURCE USAGE -----
+Maximum CPU Usage: 19.30%
+Maximum RAM Usage: 77.10%
+Maximum Disk Usage: 95.00%
+
+----- HEALTH STATUS COUNTS -----
+WARNING: 1
+
+----- ALERT ANALYSIS -----
+Low disk space: 1 occurrences
+
+=============================================
